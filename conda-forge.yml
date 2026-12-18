@@ -14,6 +14,7 @@ azure:
   build_id: 43
   user_or_org: TileDB-Inc
   project_name: CI
+  project_id: 836549eb-f74a-4986-a18f-7fbba6bbb5f0
   store_build_artifacts: True
 workflow_settings:
   free_disk_space: max
