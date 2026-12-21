@@ -22,7 +22,7 @@ jobs:
         vm_image: ubuntu-latest
         CONFIG_SHORT: linux_64_
   timeoutInMinutes: 360
-  variables: {}
+  variables: []
 
   steps:
   - script: |
