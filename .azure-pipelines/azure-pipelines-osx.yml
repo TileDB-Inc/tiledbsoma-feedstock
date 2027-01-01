@@ -11,7 +11,7 @@ jobs:
       osx_64_:
         CONFIG: osx_64_
         UPLOAD_PACKAGES: 'True'
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: max
         pagefile_size: 0
         resize_partitions: false
@@ -22,7 +22,7 @@ jobs:
       osx_arm64_:
         CONFIG: osx_arm64_
         UPLOAD_PACKAGES: 'True'
-        build_workspace_dir: ~/miniforge3/conda-bld
+        build_workspace_dir: /opt/conda-bld
         free_disk_space: max
         pagefile_size: 0
         resize_partitions: false
@@ -46,7 +46,7 @@ jobs:
       export GIT_BRANCH=$BUILD_SOURCEBRANCHNAME
       export MINIFORGE_HOME=$(tools_install_dir)
       export OSX_FORCE_SDK_DOWNLOAD="1"
-      export UPLOAD_ON_BRANCH="main"
+      export UPLOAD_ON_BRANCH="nightly-build"
       export flow_run_id=azure_$(Build.BuildNumber).$(System.JobAttempt)
       export remote_url=$(Build.Repository.Uri)
       export sha=$(Build.SourceVersion)
